@@ -1,4 +1,4 @@
-#Welcome to my GitHub, I'm So Nizaa! 
+# Welcome to my GitHub, I'm So Nizaa! 
 
 🎓 Information Technology Student  
 
@@ -28,7 +28,7 @@ I’m a junior frontend developer who loves building modern, responsive, and int
  
  • Exploring modern frontend development.
 
- #🤝 Let’s Connect!
+ # 🤝 Let’s Connect!
  
  • 💻 GitHub:https://github.com/Sokunniza-dev
 
